@@ -1,0 +1,29 @@
+Field voices of a sun — identity expressed through influence across space
+===============================================================================
+
+Gravitational field — curvature without contact:
+  g(r) = GM / r^2
+
+Radiative field — outward energy density:
+  I(r) = L / (4πr^2)
+
+Thermal field — heat flows down gradients:
+  q = −k ∇T
+
+Electromagnetic field — charges accelerate:
+  F = qE
+
+Photon field — momentum transfer at distance:
+  p = E / c
+
+Ionization field — position-dependent charge state:
+  Neutral → Ionized (within reach)
+
+Temporal field — field strength sets rates:
+  near: rapid change, far: slow change
+
+Orbital field — stability regions exist at specific radii:
+  stable paths emerge where curvature and speed match
+
+Minimal field voice
+Motion curves; energy propagates; heat flows; charges accelerate; atoms ionize.

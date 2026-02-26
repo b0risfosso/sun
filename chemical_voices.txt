@@ -1,0 +1,29 @@
+Chemical voices of a sun — identity expressed through reaction and transformation
+===============================================================================
+
+Combustion — initiation (activation energy crossed)
+C + O2 → CO2 + heat + light
+
+Evaporation — molecular escape
+H2O(liquid) → H2O(gas)
+
+Photosynthesis — synthesis
+6CO2 + 6H2O + energy → C6H12O6 + 6O2
+
+Ionization — electron removal
+Atom + energy → Ion+ + e−
+
+Oxidation — accelerated transformation
+Fe + O2 → Fe2O3
+
+Decomposition — breaking bonds
+A—B + energy → A + B
+
+Equilibrium shift — changing balance with energy
+A + B ⇌ C + D   (energy shifts → products)
+
+Radical formation — reactive intermediates
+O2 + energy → 2 O·
+
+Minimal chemical voice
+Bonds break; bonds form; electrons move; molecules separate; molecules combine; reactions accelerate.

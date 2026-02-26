@@ -1,0 +1,78 @@
+Mathematical voice of a sun — identity expressed as structural transformation
+==============================================================================
+
+Core system (structural voice)
+------------------------------------------------------------------------------
+1) Fusion (existence through transformation)
+   4 ¹H → ⁴He + 2 e⁺ + 2 νₑ + γ + ΔE
+
+2) Mass–energy equivalence (energy as released mass)
+   ΔE = Δm c²
+
+3) Luminosity (continuous emission rate)
+   L = dE/dt
+
+4) Hydrostatic equilibrium (resistance to collapse)
+   dP/dr = − G M(r) ρ(r) / r²
+
+5) Radiation propagation (outward transfer)
+   I(r) = L / (4π r²)
+
+6) Internal thermal state (thermal identity)
+   E_thermal = (3/2) N k T
+
+7) Lifetime continuity (duration set by self-conversion)
+   τ = M c² / L
+
+Minimal reduced form
+   m → E
+   E → ∞   (as influence spreads)
+   dE/dt > 0
+   existence = continuous release
+
+Numeric instantiation (Solar reference values)
+------------------------------------------------------------------------------
+M = 1.988470e+30 kg
+R = 6.957000e+08 m
+L = 3.828000e+26 W (J/s)
+
+Fusion magnitude (per 4p→He reaction; structural scale)
+ΔE ≈ 4.282618e-12 J
+Equivalent Δm = ΔE/c² ≈ 4.765055e-29 kg
+Check ΔE = Δm c² → 4.282618e-12 J
+
+Hydrostatic equilibrium (toy model: constant density sphere)
+ρ = M / (4/3 π R³) ≈ 1.409822e+03 kg/m³
+P(0) (toy central pressure, with P(R)=0) ≈ 1.344736e+14 Pa
+Sample profile: r/R , P(r) [Pa] , M(r) [kg]
+   0.0   1.344736e+14   0.000000e+00
+   0.2   1.290947e+14   1.590776e+28
+   0.4   1.129579e+14   1.272621e+29
+   0.6   8.606314e+13   4.295095e+29
+   0.8   4.841051e+13   1.018097e+30
+   1.0   0.000000e+00   1.988470e+30
+
+Radiation propagation (inverse-square)
+I(1 R☉) = L/(4πr²) ≈ 6.293874e+07 W/m²
+I(10 R☉) = L/(4πr²) ≈ 6.293874e+05 W/m²
+I(1 AU) = L/(4πr²) ≈ 1.361166e+03 W/m²
+
+Thermal identity (demonstration magnitude)
+T ≈ 1.500000e+07 K
+N ≈ M/m_u ≈ 1.197485e+57 particles (crude structural scale)
+E_thermal = (3/2) N k T ≈ 3.719938e+41 J
+
+Lifetime continuity
+τ = M c² / L ≈ 4.668620e+20 s  (1.479396e+13 years)
+
+Identity through release (mass bookkeeping)
+dM/dt = −L/c² ≈ -4.259224e+09 kg/s
+
+Translation into existential meaning (structural)
+------------------------------------------------------------------------------
+Matter becomes energy.
+Energy becomes radiation.
+Radiation becomes influence.
+Influence spreads across distance.
+Equilibrium sustains existence.
+Existence persists through continuous transformation.

@@ -1,0 +1,15 @@
+Boundary voices of a sun — identity expressed through separation, transition, and controlled passage
+===============================================================================
+
+Surface emission — interior energy crosses to exterior radiation.
+Radiative boundary — boundary filters; some escapes, some is redirected.
+Gravitational boundary — escape threshold: v_escape = sqrt(2GM/r).
+Thermal boundary — gradient, not a line: intensity decreases outward.
+Visibility boundary — perceptual edge; influence exceeds perception.
+Plasma containment boundary — structure held by force balance.
+Heliospheric boundary — domain transition: solar-controlled → interstellar-controlled.
+Photon escape boundary — delayed release: core → layers → surface → escape.
+Shadow boundary — contrast: obstruction defines light vs absence.
+
+Minimal boundary voice
+Energy crosses; matter remains or escapes; temperature transitions; influence diminishes; domains separate.

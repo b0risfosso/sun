@@ -1,0 +1,43 @@
+Energy voices of a sun — identity expressed through transfer and transformation
+===============================================================================
+
+Heat voice — thermal equalization
+Temperature difference decreases over time:
+  dT/dt ∝ −(T_hot − T_cold)
+
+Light voice — radiative propagation
+Energy travels outward; intensity decreases with distance:
+  I ∝ 1/r²
+
+Electromagnetic voice — oscillation
+Electric and magnetic fields sustain each other:
+  ∂E/∂t → B,   ∂B/∂t → E
+
+Radiative pressure voice — momentum transfer
+Photons push matter when absorbed.
+
+Chemical energy voice — rearrangement
+Bonds break and reform:
+  A—B + C → A + B—C
+
+Potential energy voice — position
+Stored energy converts to motion when constraint is removed:
+  E_p = m g h
+
+Kinetic energy voice — motion
+Energy expressed through movement:
+  E_k = (1/2) m v²
+
+Minimal structural voices
+Heat: difference → equalization
+Light: source → expansion
+EM: oscillation → propagation
+Pressure: momentum → displacement
+Chemical: bonds → rearrangement
+Potential: position → release
+Kinetic: mass → velocity
+
+Translation
+Energy exists only in transfer.
+Energy is change in state.
+Energy speaks by moving from where it is to where it is not.
